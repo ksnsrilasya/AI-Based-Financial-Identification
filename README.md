@@ -71,7 +71,7 @@ Academic project – source code and documentation uploaded to GitHub.
 
 ## Project Guide
 
-**M R D B Soundarya**
+**Mrs B Soundarya**
 
 ## Author
 
